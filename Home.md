@@ -1,6 +1,6 @@
 Bienvenus sur le wiki du projet poissons_rivieres_france!
 
-Ici, on peut tenir à jour l'avancée du projet sur ce wiki. Nico, Camille et Alban, lachez vous et notez vos idées et questions ici. C'est un peu comme un cahier de labo qui documente la structure de notre projet, les questions posées etc. 
+Ici, on peut tenir à jour l'avancée du projet. Nico, Camille et Alban, lachez-vous et notez vos idées et questions ici. C'est un peu comme un cahier de labo qui documente la structure de notre projet, les questions posées etc. 
 
 ## Organisation du dossier
 
