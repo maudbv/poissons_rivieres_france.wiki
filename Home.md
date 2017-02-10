@@ -9,3 +9,13 @@ Le repository est créé avec une structure initiale:
 - data: tous les fichiers de données brutes à importer dans R
 - README.md file: descriptif bref du 'repository'
 - fichiers .Rmd: fichiers Rmarkdown qui sourcent les scripts R et lancent les analyses. On peut faire un fichier par analyse.
+
+
+## Notes de meeting
+
+
+### 10 février 2017 - Kfetisch - A + C + M
+- découverte de github en ligne: travailler sous forme de milestones/issues et utiliser le WIKI comme espace de communication du groupe.
+- nouveau milestone: évaluer la qualité des données temporelles pour déterminer les questions que l'on peut poser.
+- Refléxion sur les données temporelles: comment trier les stations aux données "utilisables" vs. des stations où il ya trop de trou dans les données? Quels critères utiliser? 
+
