@@ -1,0 +1,1 @@
+ici on peut lister les questions de recherches à tester et nos hypothèses, ainsi que nos méthodes et raisonnements.
