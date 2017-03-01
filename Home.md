@@ -19,3 +19,5 @@ Le repository est créé avec une structure initiale:
 - nouveau milestone: évaluer la qualité des données temporelles pour déterminer les questions que l'on peut poser.
 - Refléxion sur les données temporelles: comment trier les stations aux données "utilisables" vs. des stations où il ya trop de trou dans les données? Quels critères utiliser? 
 
+## Notes bilbio
+ - Regarding the choice of Hydrological Units as Regional pools, see the discussion of: Irz P., Argillier C. & Oberdorff T. (2004) Native and introduced fish species richness in French lakes: local and regional influences. Global Ecology and Biogeography 13, 335–344.
